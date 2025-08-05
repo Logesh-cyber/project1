@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Query</title>
+</head>
+<style>
+    /* small screen */
+    body{
+        font-size: 32px;
+        background-color: brown;
+    }
+
+    /* medium screen */
+    @media screen and (min-width:600px) {
+        body{
+            font-size: 12px;
+            background-color:   aqua;
+        }
+    }
+    
+    /* large screen */
+    @media screen and (min-width:900px){
+        body{
+            font-size: 24px;
+            background-color:   rgb(21, 255, 0);
+        }
+    }
+    
+</style>
+<body>
+    <h1>simple media query</h1>
+</body>
+</html>

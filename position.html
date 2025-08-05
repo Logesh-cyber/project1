@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>position</title>
+</head>
+<style>
+    body{
+        margin: 0;
+        font-family: monospace;
+    }
+    header{
+        position: sticky;
+        background-color: black;
+        top: 0;
+        color: aliceblue;
+        text-align: center;
+        padding: 20px;
+        z-index: 1000;
+    }
+    .container{
+        position: relative;
+        background-color: aqua;
+        top: 0;
+        padding: 50px;
+        color: black;
+    }
+    .absolute-box{
+        position: absolute;
+        background-color: red;
+        color: white;
+        width: 100px;
+        height: 100px;
+        left: 92%;
+        top:20px
+    }
+    .content{
+        height: 1000px;
+        padding: 50px;
+    }
+    .fix{
+        position: fixed;
+        color: black;
+        background-color: yellow;
+        padding: 20px;
+        left: 92%;
+        bottom:0
+    }
+    .a{
+        background-color: blue;
+        position: relative;
+        width: 100px;
+        height: 100px;
+        padding: 20px;
+        z-index: 1;
+    }
+    .b{
+       background-color: rgb(0, 255, 85);
+        position: absolute;
+        width: 100px;
+        height: 100px;
+        padding: 10px;
+        z-index: 0; 
+    }
+</style>
+<body>
+    <header>
+        This my simple web page
+    </header>
+
+    <div class="container">
+        <div class="absolute-box">box</div>
+        <p>This is simple position</p>
+    </div>
+    <div class="fix">fixed</div>
+
+    <div class="content">
+        <p>This is simple text</p>
+        <p>This is simple tex2</p>
+    </div>
+
+    <div class="a">first</div>
+    <div class="b">second</div>
+    
+</body>
+</html>
